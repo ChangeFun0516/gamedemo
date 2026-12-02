@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>废土求生：潜力人类</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="bg-container"></div>
+
+    <div id="hud">
+        <div class="stat-row">
+            <div class="stat-item">HP: <span class="stat-val hp-val" id="ui-hp">100</span>/100</div>
+            <div class="stat-item">MP: <span class="stat-val mp-val" id="ui-mp">50</span>/50</div>
+            <div class="stat-item">体力: <span class="stat-val stamina-val" id="ui-stamina">100</span>/100</div>
+        </div>
+        <div class="stat-row">
+            <div class="stat-item">金币: <span class="stat-val gold-val" id="ui-gold">0</span> G</div>
+        </div>
+    </div>
+
+    <div id="sys-menu">
+        <button class="sys-btn" onclick="openModal('proficiency')">专精</button>
+        <button class="sys-btn" onclick="openModal('inventory')">背包</button>
+        <button class="sys-btn" onclick="openModal('achievements')">成就</button>
+        <button class="sys-btn" onclick="openModal('save')">系统</button>
+    </div>
+
+    <div id="modal" onclick="closeModal()">
+        <div id="modal-content" onclick="event.stopPropagation()">
+            <h2 id="modal-title">标题</h2>
+            <div id="modal-body">内容</div>
+            <button class="close-btn" onclick="closeModal()">关闭</button>
+        </div>
+    </div>
+
+    <div id="toast"></div>
+
+    <div id="game-ui">
+        <div id="text-box" onclick="skipTyping()"></div>
+        <div id="choices"></div>
+    </div>
+
+    <script src="story.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
